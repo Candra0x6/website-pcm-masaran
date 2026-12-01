@@ -103,7 +103,7 @@ if 'test' in sys.argv:
             'NAME': ':memory:',
         }
     }
-else:
+elif not database_url:
     db_path = BASE_DIR / 'db.sqlite3'
     if os.environ.get('VERCEL'):
         import shutil
