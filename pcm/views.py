@@ -228,7 +228,7 @@ TUJUAN_BERDIRI_MUHAMMADIYAH = {
     'maksud_dan_tujuan': 'Menegakkan dan menjunjung tinggi Agama Islam sehingga terwujud masyarakat Islam yang sebenar-benarnya.',
     'dasar_hukum_ad': 'Anggaran Dasar Muhammadiyah Bab III Pasal 4 Ayat 1',
     'latar_belakang': 'K.H. Ahmad Dahlan mendirikan persyarikatan Muhammadiyah dilandasi oleh kegelisahan mendalam atas keterbelakangan pendidikan umat Islam, maraknya amalan takhayul, bid\'ah, dan khurafat (TBC) yang mencemari kemurnian akidah, serta keprihatinan atas nasib kaum miskin dan anak-anak yatim yang terabaikan. Beliau menerjemahkan pemahaman teologis Surat Al-Ma\'un ke dalam praksis gerakan sosial modern melalui pendirian sekolah, rumah sakit (PKO), dan rumah yatim.',
-    'foto_pendiri': 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    'foto_pendiri': '/static/images/tujuan_muhammadiyah.jpg',
     'tiga_pilar_gerakan': [
         {
             'judul': 'Gerakan Islam',
@@ -249,7 +249,8 @@ PHIWM_DATA = {
     'judul': 'Pedoman Hidup Islami Warga Muhammadiyah (PHIWM)',
     'keputusan': 'Keputusan Muktamar Muhammadiyah ke-44 Tahun 2000 di Jakarta',
     'pengertian': 'PHIWM adalah pedoman nilai, norma, dan etika Islami yang menjadi rujukan moral bagi seluruh pimpinan, anggota, dan simpatisan Muhammadiyah dalam mengamalkan ajaran Islam secara kaffah guna mewujudkan keteladanan mulia (uswah hasanah).',
-    'foto_buku': 'https://images.unsplash.com/photo-1532012164546-f432f2e3777a?auto=format&fit=crop&w=800&q=80',
+    'foto_buku': '/static/images/phiwm_kehidupan.jpg',
+    'pdf_url': '/media/dokumen/phiwm_muhammadiyah_muktamar_44.pdf',
     'dimensi_kehidupan': [
         {
             'nomor': '01',
@@ -299,6 +300,7 @@ DOKUMEN_DASAR_MUHAMMADIYAH = [
         'inti_pokok': 'Memuat 7 pokok pikiran fundamental yang menjadi landasan filosofis persyarikatan, menegaskan tauhid sebagai asas hidup manusia, urgensi hidup bermasyarakat, syariat Islam sebagai satu-satunya hukum kebenaran, perlunya organisasi sebagai wasilah dakwah, dan cita-cita mewujudkan masyarakat Islam yang sebenar-benarnya.',
         'tag': 'Ruh Ideologi & Asas Persyarikatan',
         'warna': 'brand',
+        'pdf_url': '/media/dokumen/muqaddimah_anggaran_dasar_muhammadiyah_madm.pdf',
     },
     {
         'singkatan': 'Kepribadian',
@@ -308,6 +310,7 @@ DOKUMEN_DASAR_MUHAMMADIYAH = [
         'inti_pokok': 'Merumuskan jati diri hakiki persyarikatan dan pedoman sikap gerak warga. Menegaskan 10 sifat utama Muhammadiyah: beramal dan berjuang untuk perdamaian dan kesejahteraan, memperbanyak kawan, lapang dada, mengindahkan hukum negara, amar ma\'ruf nahi munkar, serta aktif bekerjasama dengan golongan Islam manapun.',
         'tag': 'Jati Diri & Kharakter Gerak',
         'warna': 'emerald',
+        'pdf_url': '/media/dokumen/khittah_perjuangan_dan_kepribadian_muhammadiyah.pdf',
     },
     {
         'singkatan': 'MKCHM',
@@ -317,6 +320,7 @@ DOKUMEN_DASAR_MUHAMMADIYAH = [
         'inti_pokok': 'Sistematisasi ideologi persyarikatan yang memuat konsepsi aqidah murni, pandangan komprehensif tentang ajaran Islam (aqidah, ibadah, akhlak, dan muamalat dunyawiyah), fungsi Muhammadiyah di Indonesia, serta cita-cita masyarakat adil makmur yang diridhai Allah SWT berlandaskan nilai-nilai profetik.',
         'tag': 'Pedoman Sistemik Ideologi',
         'warna': 'purple',
+        'pdf_url': '/media/dokumen/matan_keyakinan_dan_cita_cita_hidup_muhammadiyah_mkchm.pdf',
     },
     {
         'singkatan': 'Khittah',
@@ -326,6 +330,7 @@ DOKUMEN_DASAR_MUHAMMADIYAH = [
         'inti_pokok': 'Pedoman garis kebijakan dakwah dan panduan posisi strategis Muhammadiyah dalam merespons dinamika kehidupan sosial-politik. Menegaskan bahwa Muhammadiyah tidak berafiliasi dan tidak terikat dengan partai politik manapun, serta menjalankan politik keadaban (high politics) berbasis moralitas kebangsaan.',
         'tag': 'Garis Kebijakan Dakwah & Politik',
         'warna': 'blue',
+        'pdf_url': '/media/dokumen/khittah_perjuangan_dan_kepribadian_muhammadiyah.pdf',
     },
 ]
 
